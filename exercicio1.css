@@ -1,0 +1,59 @@
+body{
+    font-family: Arial, sans-serif;
+    background-image:
+    linear-gradient(rgba(226, 23, 23, 0.5),rgba(255,255,255,0.5)),url('./imagem_fundo_tela/imagem-de-fundo-de-tela.jpg');
+    background-size: cover;
+    background-repeat: no-repeat ;
+    background-attachment: fixed;
+    color: #0a0a0a;
+    margin: 0;
+    padding: 20px;
+}
+.cabecalho{
+    background-color: #e29eb2;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.menu{
+    list-style-type: square;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    justify-content: flex-end;
+    padding: 0;
+    margin-top: 10px;
+}
+
+h1{
+    color: #0a2c0c;
+    text-align: center;
+}
+
+hr {
+    border: 1px solid #ccc;
+}
+
+p {
+    font-size: 16px;
+}
+
+img {
+    height: 300px;
+}
+img :hover{
+    transform: scale(1.1);
+    background-color: #0a0a0a;
+}
+footer{
+    width: 100%;
+    background-color: #e29eb2;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    text-align: center;
+}
